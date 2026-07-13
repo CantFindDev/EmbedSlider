@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Embed Slider</title>
+    <script>document.write('<link rel="stylesheet" href="slider.css?t=' + Date.now() + '">');</script>
+  </head>
+  <body>
+    <main class="slider" aria-roledescription="carousel" aria-label="Featured content">
+      <div class="slider__viewport">
+        <div class="slider__track" id="sliderTrack" aria-live="polite"></div>
+        <button class="slider__arrow slider__arrow--previous" id="previousButton" type="button" aria-label="Previous slide">
+          <span aria-hidden="true">‹</span>
+        </button>
+        <button class="slider__arrow slider__arrow--next" id="nextButton" type="button" aria-label="Next slide">
+          <span aria-hidden="true">›</span>
+        </button>
+      </div>
+      <div class="slider__footer">
+        <div class="slider__dots" id="sliderDots" aria-label="Slide selection"></div>
+        <span class="slider__counter" id="sliderCounter"></span>
+      </div>
+      <p class="slider__message" id="sliderMessage" hidden></p>
+    </main>
+    <script>document.write('<script src="slider.js?t=' + Date.now() + '"><\/script>');</script>
+  </body>
+</html>
