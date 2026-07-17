@@ -1,6 +1,11 @@
 ﻿{
     "slides":  [
-                   "0_trailer.txt",
-                   "1_CervanGameplayImage.jpg"
+                   "0_CervanTrailerLink.txt",
+                   "1_CervanCinematicImage.jpg",
+                   "2_CervanGameplayRadarImage.jpg",
+                   "3_CervanGameplayCactusImage.jpg",
+                   "4_CervanVillageCinematicImage.png",
+                   "5_CervanGameplaySpiceImage.jpg",
+                   "6_CervanGameplayNightImage.jpg"
                ]
 }
